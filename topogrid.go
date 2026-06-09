@@ -6,8 +6,9 @@ package topogrid
 import (
 	"errors"
 	"fmt"
-	"github.com/yourbasic/graph"
 	"sync"
+
+	"github.com/yourbasic/graph"
 )
 
 const (
